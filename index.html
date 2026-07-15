@@ -3,8 +3,8 @@
 
 <head>
   <title>Harmony Monroe - Games & Art</title>
-  <link rel="icon" href="content/logo/svg7.svg" sizes="any" type="image/svg+xml">
-  <meta property="og:image" content="content/logo/harmony-monroe-black-white.png">
+  <link rel="icon" href="content/image/svg7.svg" sizes="any" type="image/svg+xml">
+  <meta property="og:image" content="content/image/harmony-monroe-black-white.png">
 
   <!-- Required meta tags -->
   <meta charset="utf-8">
@@ -286,13 +286,13 @@
 
     <div class="row row-cols-1 gx-0 gy-0" style="margin: 10px 0 0 0;">
         <!--div class="col mx-auto title0 nobell" style="padding: 1%">HARMONY<br>MONROE</div-->      
-        <a href="#" class="col mx-auto" style="padding: 5% 25%"><img class="img-fluid bell" src="content/logo/svg71000.png"> </a>
+        <a href="#" class="col mx-auto" style="padding: 5% 25%"><img class="img-fluid bell" src="content/image/svg71000.png"> </a>
       </div>
 
     <div class="row row-cols-2 gx-5% gy-0" style="margin: 10px 0 0 0">
-        <a href="https://harmonymonroe.itch.io/skateparker" target="_blank" class="col mx-auto bell foot"> <img src="content/game/skateparker.png" class="button img-fluid w-100"><br>Skateparker<br>:(>-/o</a>
-        <a href="https://store.steampowered.com/app/3733440/Tiny_Crate/" target="_blank" class="col mx-auto bell foot"> <img src="content/game/tiny-crate-itch-cover.png" class="button img-fluid w-100"><br>Tiny Crate</a>
-        <a href="https://store.steampowered.com/app/1993830/ROTA_Bend_Gravity/?curator_clanid=45670486" target="_blank" class="col mx-auto bell foot"> <img src="content/game/rota_bend_gravity.png" class="button img-fluid w-100"><br>ROTA:<br>Bend Gravity</a>
+        <a href="https://harmonymonroe.itch.io/skateparker" target="_blank" class="col mx-auto bell foot"> <img src="content/image/skateparker.png" class="button img-fluid w-100"><br>Skateparker<br>:(>-/o</a>
+        <a href="https://store.steampowered.com/app/3733440/Tiny_Crate/" target="_blank" class="col mx-auto bell foot"> <img src="content/image/tiny-crate-itch-cover.png" class="button img-fluid w-100"><br>Tiny Crate</a>
+        <a href="https://store.steampowered.com/app/1993830/ROTA_Bend_Gravity/?curator_clanid=45670486" target="_blank" class="col mx-auto bell foot"> <img src="content/image/rota_bend_gravity.png" class="button img-fluid w-100"><br>ROTA:<br>Bend Gravity</a>
       </div>
 
   </div>
@@ -307,7 +307,7 @@
       <div class="row row-cols-1 gx-0 gy-0" style="margin: 70px 0px 0px 0px">
 
         <div class="row row-cols-2 gx-0 gy-0 bell" style="margin: 0 0 20px 0;">
-          <div class="foot col mx-auto my-auto"> <a href="https://github.com/HarmonyHoney/" target="_blank" class="foot"> <img class="pic" src="content/logo/skate_crop.webp"> </a> </div>
+          <div class="foot col mx-auto my-auto"> <a href="https://github.com/HarmonyHoney/" target="_blank" class="foot"> <img class="pic" src="content/image/skate_crop.webp"> </a> </div>
           <div class="foot col mx-auto my-auto text-start">Harmony Honey<br>Monroe</div>
         </div>
 
@@ -321,8 +321,8 @@
 
 
     <div class="row row-cols-2 gx-3% gy-0" style="margin: 50px 0 0 0">
-        <a href="https://store.steampowered.com/developer/HarmonyMonroe" class="col mx-auto bell" target="_blank"> <img src="content/logo/steam.svg" class="button logo img-fluid"> </a>
-        <a href="https://harmonymonroe.itch.io/" class="col mx-auto bell" target="_blank"> <img src="content/logo/itch.svg" class="button logo itch img-fluid"> </a>
+        <a href="https://store.steampowered.com/developer/HarmonyMonroe" class="col mx-auto bell" target="_blank"> <img src="content/image/steam.svg" class="button logo img-fluid"> </a>
+        <a href="https://harmonymonroe.itch.io/" class="col mx-auto bell" target="_blank"> <img src="content/image/itch.svg" class="button logo itch img-fluid"> </a>
     </div>
 
 
@@ -386,12 +386,12 @@
     
     <!-- run n gun guy -->
     <div class="col-lg">
-      <div class="divblock"><img src="content/art/runngun.svg" class="contentblock"/></div>
+      <div class="divblock"><img src="content/image/runngun.svg" class="contentblock"/></div>
     </div>
     
     <!-- hld fan art -->
     <div class="col-lg">
-      <div class="divblock"><img src="content/art/hld-fanart-square.svg" class="contentblock"/></div>
+      <div class="divblock"><img src="content/image/hld-fanart-square.svg" class="contentblock"/></div>
     </div>
   
   </div> </div> <!-- End Inner Container --> </div>
@@ -422,8 +422,13 @@
   <!-- MY SCRIPTS -->
   <script>
     function bell(){
-        var audio = new Audio("content/sfx/bell.ogg");
+        var audio = new Audio("content/audio/water-bowl-jar-coffee.wav");
+        audio.playbackRate = lerp(0.5, 4.0, Math.random())
         audio.play();
+    };
+
+    function lerp(a, b, t) {
+	    return a + (b - a) * t;
     };
 
     function set_bell(){
